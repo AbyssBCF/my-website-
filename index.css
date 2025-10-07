@@ -1,0 +1,125 @@
+h1,h2,h3,h4,h5,h6 
+{
+  font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: Bold;
+  font-size: 75px;
+  text-align: center;
+  padding: 10px 20px;
+  color: whitesmoke;
+  
+}
+
+h1{
+  font-family: "Raleway", serif;
+  background-color: skyblue;
+  padding: 200px;
+}
+
+h2{
+  font-family: "DM Serif Text", serif;
+  font-weight: 300;
+  font-style: Bold;
+  font-size: 50px;
+  float: none;
+  padding: 25px;
+  margin-bottom: 50px;
+  color: whitesmoke;
+}
+
+h3{
+  font-family: "DM Serif Text", serif;
+  font-weight: 200;
+  font-style: Bold;
+  font-size: 35px;
+  text-align: center;
+  margin-bottom: 10px;
+  color: whitesmoke;
+}
+
+body 
+{
+  /* the style of the body tag */
+  text-align: center;
+  width: 100%;
+  padding-bottom: 100px;
+  font-size: 25px;
+  color: whitesmoke;
+  background-color: darkblue;
+}
+
+header 
+{
+  /* header style */
+  
+  font-family: "DM Serif Text", serif; /* font used */
+  font-weight: 400; /* how big the font is */
+  font-style: normal; /* normal font style */
+  font-size: 50px; /* making the font big because it is a title */
+  text-align: center; /* making sure everything is in the centre */ 
+  color: whitesmoke;
+}
+
+main
+{
+background-color: darkblue;
+
+}
+
+main.wrapper 
+{
+  /* the text wrapper for the main part of the text */
+  
+  width: 1000px;
+  margin: 0 auto;
+}
+
+a:link 
+{
+  color: whitesmoke;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:visited {
+  color: whitesmoke;
+  background-color: transparent;
+  text-decoration: none;
+}
+a:hover {
+  color: grey;
+}
+a:active {
+  color: whitesmoke;
+  background-color: transparent;
+  text-decoration: none;
+}
+p
+{
+    padding: 20px 20px;
+}
+
+.scroll-watcher
+{
+  height: 10px;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  background-color: lime;
+  width: 100%;
+  scale: 0 1;
+  transform-origin: left;
+
+  animation: scroll-watcher linear;
+  animation-timeline: scroll();
+}
+
+@keyframes scroll-watcher
+{
+  to {scale: 1 1;}
+}
+
+
+
+
+
